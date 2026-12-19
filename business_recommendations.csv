@@ -1,0 +1,6 @@
+Business Area,Recommendation
+Fraud Monitoring,Use XGBoost fraud probabilities to prioritize suspicious transactions.
+Investigation Team,Review high-risk alerts and investigate potential fraud.
+Customer Experience,Reduce unnecessary customer interruptions by monitoring false positives.
+Model Monitoring,"Monitor precision, recall and PR-AUC regularly."
+Explainable AI,Use SHAP explanations to understand important prediction factors.

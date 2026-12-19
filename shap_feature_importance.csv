@@ -1,0 +1,713 @@
+Feature,Mean_Absolute_SHAP
+num__V258,0.20392783
+num__C14,0.18884172
+cat__card6_credit,0.17410792
+num__TransactionAmt,0.1669256
+num__V70,0.16591665
+num__C1,0.13071497
+num__V294,0.12666406
+num__C13,0.10610414
+num__C11,0.10256018
+num__V91,0.09525205
+num__card1,0.093448766
+num__D3,0.08577423
+num__C6,0.08323748
+cat__M6_F,0.08212057
+num__D2,0.080064416
+num__card2,0.07829862
+num__V48,0.07656306
+num__D15,0.075988375
+num__C8,0.07423824
+num__D4,0.06712738
+cat__M5_F,0.065849505
+num__Transaction_Day,0.06313906
+cat__ProductCD_R,0.062681764
+num__card5,0.061147865
+num__TransactionDT,0.05956256
+num__V308,0.053106416
+num__C2,0.04994136
+num__card3,0.047062743
+num__V201,0.04699145
+num__TransactionAmt_Log,0.04627232
+num__Hour_Sin,0.0446288
+num__C5,0.044210687
+cat__P_Email_Provider_gmail,0.04364601
+num__D10,0.038639657
+num__V312,0.036664546
+num__addr1,0.0349069
+num__id_17,0.03429804
+num__dist1,0.033407886
+num__V283,0.03311895
+num__D1,0.032604706
+num__D11,0.030675152
+num__V29,0.030461097
+num__V187,0.026304847
+num__Transaction_Hour,0.026159832
+num__C9,0.02392945
+num__V128,0.022726119
+cat__card4_mastercard,0.022370575
+cat__ProductCD_C,0.021912422
+num__D8,0.021083523
+num__V281,0.020507459
+cat__P_emaildomain_anonymous.com,0.020233529
+num__id_06,0.02014373
+cat__M3_F,0.020092003
+cat__M4_M1,0.019812528
+cat__R_emaildomain_anonymous.com,0.019417439
+num__V310,0.01921855
+num__V102,0.018963985
+num__C4,0.01885562
+num__V285,0.01882802
+num__V165,0.01815131
+cat__DeviceType_desktop,0.017144755
+num__D_Missing_Count,0.016899591
+num__V_Missing_Count,0.016441835
+num__V133,0.016396368
+num__V45,0.016204474
+num__V82,0.013779681
+num__id_05,0.013114413
+cat__P_emaildomain_gmail.com,0.012797097
+num__V53,0.01191045
+num__D5,0.011713551
+num__V280,0.011685809
+num__V129,0.010840501
+cat__R_emaildomain_gmail.com,0.010840071
+cat__DeviceInfo_Trident/7.0,0.010771093
+cat__card4_discover,0.010715497
+cat__DeviceInfo_MacOS,0.010548565
+num__id_20,0.010543019
+num__V87,0.0105223525
+num__V49,0.0104384255
+num__V315,0.010180481
+num__V152,0.010172477
+num__id_02,0.010025164
+num__V55,0.009888312
+num__V130,0.0097358115
+num__C10,0.009328454
+cat__ProductCD_H,0.009113497
+num__C12,0.008974309
+num__V83,0.008548747
+num__V136,0.0081251655
+cat__M2_F,0.007953453
+cat__M8_F,0.007876322
+num__V127,0.007730161
+num__V317,0.0071653295
+cat__M5_T,0.007077703
+num__V38,0.0070318636
+cat__DeviceInfo_hi6210sft Build/MRA58K,0.0069342963
+num__V54,0.006890683
+num__V296,0.0065574404
+cat__TransactionAmt_Category_High,0.006539628
+num__V282,0.0065241526
+num__id_14,0.006428644
+num__V62,0.0062906225
+num__V126,0.006220939
+cat__id_33_2560x1440,0.0060763718
+cat__id_16_Found,0.0060668676
+num__V19,0.0059557934
+cat__ProductCD_S,0.005951638
+num__V309,0.005898622
+cat__M9_F,0.0058064186
+cat__M4_M0,0.005679957
+cat__id_31_safari generic,0.0056741885
+num__V56,0.005662379
+num__V307,0.0055250158
+num__V99,0.0053455727
+num__Identity_Missing_Count,0.0053204065
+num__V20,0.0052952226
+num__id_01,0.0051938025
+cat__M6_T,0.0051754923
+num__V261,0.0051179263
+num__V35,0.0048322454
+num__V156,0.004295658
+num__V131,0.004285658
+num__id_03,0.0042646956
+cat__P_emaildomain_yahoo.com,0.0042226105
+num__V149,0.0040591354
+num__V98,0.0038705252
+cat__id_31_infrequent_sklearn,0.00366493
+cat__M3_T,0.003448962
+num__V64,0.0034249886
+num__V316,0.0034028904
+num__V61,0.0033433381
+num__D13,0.0031229143
+num__id_09,0.0030525895
+num__V313,0.0030365249
+num__C3,0.0027961938
+cat__id_31_chrome 63.0,0.0026932694
+num__V335,0.0025462038
+cat__P_emaildomain_infrequent_sklearn,0.0024230683
+num__V320,0.0022654233
+cat__R_emaildomain_hotmail.com,0.0022519212
+num__id_19,0.0022472686
+cat__R_Email_Provider_gmail,0.0022186069
+num__V225,0.0021935352
+cat__P_emaildomain_verizon.net,0.002172235
+cat__P_Email_Provider_hotmail,0.0021651878
+num__V314,0.0021579051
+num__V293,0.0021493437
+num__Hour_Cos,0.0021483814
+num__V333,0.0020807306
+cat__P_emaildomain_aol.com,0.002056846
+num__V24,0.0020283556
+num__V13,0.002014707
+num__V36,0.0019933153
+num__V8,0.0019727002
+num__V172,0.0019453657
+cat__id_31_ie 11.0 for desktop,0.0019348443
+num__V2,0.001933848
+num__V59,0.001926065
+cat__ProductCD_W,0.0019088843
+num__V291,0.0018888272
+cat__id_30_Windows 7,0.0018794399
+cat__card4_visa,0.0018665878
+cat__P_emaildomain_sbcglobal.net,0.0018381824
+cat__card6_debit,0.0017924887
+num__V160,0.0017864997
+cat__id_30_Windows 8.1,0.0016905661
+num__V34,0.0016853632
+num__V289,0.0016746392
+num__V311,0.0016446437
+num__V11,0.0016396522
+num__V76,0.0015930237
+cat__P_emaildomain_mail.com,0.0015076366
+num__V30,0.0014797717
+num__V145,0.0014505566
+num__V69,0.0014390353
+num__V203,0.0014331716
+cat__P_emaildomain_live.com,0.0013997613
+num__V224,0.0013996911
+cat__P_emaildomain_att.net,0.0013983942
+num__V47,0.001345824
+num__V96,0.0013226203
+num__V169,0.0012822094
+num__V170,0.0012547645
+cat__DeviceType_mobile,0.0012140861
+num__V268,0.0012025624
+num__V26,0.0012014162
+num__V266,0.0011707622
+num__V339,0.0011701848
+num__D6,0.0011586603
+num__V72,0.0011582909
+num__V67,0.0011558282
+num__V332,0.0011407111
+num__id_04,0.0010991021
+num__V189,0.0010939348
+num__V323,0.0010759813
+cat__P_emaildomain_ymail.com,0.0010551373
+cat__M8_T,0.0010382124
+num__V75,0.0010097221
+num__V90,0.00092849514
+num__V73,0.00092307304
+num__D12,0.0009216245
+num__V248,0.00089203875
+num__V63,0.0008868399
+num__id_07,0.0008837575
+cat__id_33_1280x720,0.00083789614
+num__V4,0.0008347252
+num__V97,0.00081988133
+num__V338,0.0008016666
+num__V12,0.00080060505
+num__V162,0.0007901965
+num__D9,0.00077567686
+cat__P_emaildomain_hotmail.com,0.00076846214
+num__V66,0.0007653377
+num__C7,0.000756025
+num__V23,0.00073850725
+num__V336,0.0007319201
+cat__R_Email_Provider_outlook,0.0007316853
+num__V60,0.00072004506
+num__V324,0.0007188892
+num__V147,0.00071272074
+cat__P_emaildomain_yahoo.com.mx,0.0007030936
+cat__P_emaildomain_comcast.net,0.0006972975
+num__V244,0.0006831494
+num__V279,0.0006826733
+num__V71,0.00067173026
+num__V217,0.00065335
+num__V231,0.0006350941
+num__V337,0.0006227454
+num__V173,0.0006015956
+num__V5,0.0005865995
+cat__id_37_F,0.00057106785
+num__V109,0.0005535764
+cat__P_emaildomain_msn.com,0.000532825
+num__V245,0.0005084535
+cat__id_30_Windows 10,0.0004934105
+cat__P_Email_Provider_sbcglobal,0.00046317469
+num__V223,0.00045928764
+num__V52,0.00045262207
+num__V150,0.00045151042
+num__id_13,0.00044753167
+cat__R_emaildomain_yahoo.com.mx,0.00043925628
+num__V205,0.00043457717
+num__V275,0.00043044722
+num__V143,0.00040883358
+cat__P_Email_Provider_anonymous,0.0003987165
+cat__id_33_1920x1080,0.00039245494
+num__V206,0.00039193995
+num__V318,0.00038912936
+num__V177,0.00037924026
+num__V134,0.0003768021
+num__V211,0.0003704163
+num__V234,0.00036953803
+num__V124,0.00036280544
+num__V161,0.0003608329
+num__V331,0.000357192
+num__V43,0.00035541976
+num__V6,0.00035270918
+cat__id_33_2208x1242,0.00035077546
+cat__P_Email_Provider_infrequent_sklearn,0.0003502531
+cat__M7_F,0.00035012854
+num__V182,0.00034887003
+num__V139,0.00034816947
+num__V132,0.00032931461
+num__V33,0.00032789606
+num__V239,0.00032345307
+num__V227,0.00032263427
+num__V306,0.00032153277
+num__V144,0.00032112372
+num__V215,0.00032105355
+num__V288,0.00032053492
+num__V81,0.0003186998
+cat__DeviceInfo_rv:59.0,0.0003111345
+num__V51,0.0003101597
+num__V207,0.00029099692
+num__V151,0.0002844572
+cat__DeviceInfo_infrequent_sklearn,0.0002823367
+num__V274,0.00027118326
+cat__id_33_1366x768,0.00026511206
+cat__TransactionAmt_Category_Medium,0.00025938312
+num__V251,0.0002591333
+num__V209,0.0002586195
+num__V267,0.00025691986
+cat__id_34_match_status:1,0.0002514229
+num__V200,0.00025095916
+cat__R_Email_Provider_anonymous,0.00024922588
+num__V85,0.00024720904
+num__id_11,0.00024575333
+num__dist2,0.0002436993
+num__V171,0.00023841376
+num__V226,0.00023786593
+cat__id_35_F,0.0002333733
+num__V321,0.00023118514
+num__V214,0.00022798772
+cat__id_31_chrome 64.0,0.00022462051
+num__V202,0.00022386122
+cat__P_emaildomain_optonline.net,0.00022365163
+num__V153,0.00022094249
+num__V58,0.0002199661
+cat__id_31_chrome 62.0,0.00021964445
+num__V179,0.00021957893
+num__V297,0.00021823066
+cat__R_Email_Provider_infrequent_sklearn,0.00021804938
+num__V284,0.0002177502
+cat__R_emaildomain_msn.com,0.0002129316
+cat__R_Email_Provider_hotmail,0.00021172377
+num__V197,0.0002068947
+cat__DeviceInfo_SM-J730GM Build/NRD90M,0.00020650565
+num__V79,0.00019863708
+cat__R_emaildomain_charter.net,0.00019666296
+cat__id_31_firefox,0.00019654442
+num__V159,0.00018484083
+num__V115,0.00018222764
+cat__R_emaildomain_icloud.com,0.0001775145
+num__V260,0.00017614927
+num__D14,0.00016861409
+num__V146,0.00016484897
+num__V250,0.00016054041
+num__V78,0.00015430554
+num__V322,0.0001484145
+cat__DeviceInfo_SM-G532M Build/MMB29T,0.00014505646
+num__V301,0.00014137881
+num__V262,0.000140502
+num__V243,0.00013793551
+num__V77,0.00013665181
+num__V229,0.00012774205
+cat__id_33_2048x1536,0.0001273329
+num__V329,0.0001260399
+num__V148,0.00012503356
+num__V103,0.00012386349
+num__V42,0.00012285548
+num__V257,0.00011535995
+num__V212,0.00011350227
+num__V86,0.000113109185
+num__V44,0.00011197824
+num__V164,0.00011015726
+num__V264,0.00010564359
+num__V194,0.000105599116
+cat__R_Email_Provider_msn,0.00010398595
+cat__id_33_1360x768,0.0001038721
+cat__DeviceInfo_iOS Device,0.00010219875
+cat__id_30_Android 7.0,0.00010025757
+num__V221,9.553603e-05
+cat__P_emaildomain_bellsouth.net,9.53048e-05
+num__V326,9.2413036e-05
+num__V265,8.9130015e-05
+num__V204,8.5775675e-05
+num__id_10,8.4159576e-05
+num__V259,8.399186e-05
+num__V80,8.332601e-05
+num__V290,7.964985e-05
+num__V7,7.8755285e-05
+cat__id_31_firefox 58.0,7.801835e-05
+num__V92,7.582364e-05
+num__V140,6.979404e-05
+num__V166,6.790824e-05
+num__id_08,6.5772096e-05
+cat__id_33_1920x1200,6.367741e-05
+num__V302,6.242161e-05
+cat__P_emaildomain_me.com,5.9610757e-05
+cat__R_emaildomain_live.com.mx,5.9518872e-05
+num__V218,5.6090164e-05
+num__V228,5.560548e-05
+num__id_18,5.2569187e-05
+cat__card4_american express,5.1714585e-05
+cat__TransactionAmt_Category_Low,5.0989976e-05
+cat__R_emaildomain_cox.net,4.988143e-05
+cat__id_30_Mac OS X 10_13_2,4.6529276e-05
+num__D7,4.643226e-05
+num__V142,4.628885e-05
+cat__id_30_iOS 11.0.3,4.470266e-05
+cat__id_30_iOS 11.2.2,4.175534e-05
+num__V232,4.0685773e-05
+num__V111,4.0169354e-05
+cat__DeviceInfo_SM-G935F Build/NRD90M,3.9637293e-05
+num__V110,3.815247e-05
+cat__id_30_Android 6.0.1,3.726724e-05
+cat__id_30_Mac OS X 10_13_3,3.6297002e-05
+num__V247,3.629357e-05
+cat__id_30_iOS 9.3.5,3.4976943e-05
+num__V242,3.4292454e-05
+num__V256,3.380612e-05
+num__V220,3.137592e-05
+cat__P_emaildomain_outlook.com,3.1151532e-05
+num__V277,2.9423018e-05
+num__id_32,2.8968152e-05
+num__V188,2.78863e-05
+num__V304,2.7853948e-05
+num__V295,2.6415104e-05
+cat__id_15_New,2.3583561e-05
+num__V219,2.2498518e-05
+cat__id_31_chrome 65.0,2.2324284e-05
+num__V101,2.2006487e-05
+num__V167,2.0077334e-05
+cat__id_31_chrome 63.0 for android,1.9708428e-05
+num__V178,1.9090357e-05
+cat__id_31_mobile safari 9.0,1.860775e-05
+num__V254,1.8298313e-05
+num__V299,1.7743361e-05
+cat__id_30_Mac OS X 10_13_1,1.7187967e-05
+num__V319,1.6904109e-05
+num__V253,1.6708453e-05
+cat__DeviceInfo_rv:11.0,1.6269056e-05
+num__V106,1.6202712e-05
+cat__id_30_iOS 11.1.1,1.5678419e-05
+cat__id_30_Mac OS X 10_12_6,1.4752978e-05
+num__V208,1.3548849e-05
+cat__id_31_firefox 59.0,1.08962395e-05
+num__V252,1.0522987e-05
+num__id_25,1.0134995e-05
+num__V199,8.979612e-06
+num__V94,8.869647e-06
+cat__id_31_samsung browser 6.2,8.778352e-06
+num__V255,7.7452e-06
+num__addr2,7.2553353e-06
+num__V246,5.54705e-06
+cat__M4_M2,5.3343247e-06
+num__V235,4.577239e-06
+cat__R_Email_Provider_sbcglobal,0.0
+cat__R_Email_Provider_prodigy,0.0
+cat__P_Email_Provider_ymail,0.0
+cat__P_Email_Provider_yahoo,0.0
+cat__P_Email_Provider_windstream,0.0
+num__V135,0.0
+cat__P_Email_Provider_mac,0.0
+num__V3,0.0
+num__V9,0.0
+cat__R_Email_Provider_att,0.0
+cat__P_Email_Provider_rocketmail,0.0
+cat__P_Email_Provider_roadrunner,0.0
+cat__DeviceInfo_rv:58.0,0.0
+cat__DeviceInfo_rv:57.0,0.0
+cat__DeviceInfo_rv:52.0,0.0
+cat__DeviceInfo_rv:48.0,0.0
+num__V141,0.0
+num__V138,0.0
+cat__R_Email_Provider_gmx,0.0
+cat__R_Email_Provider_ymail,0.0
+cat__P_Email_Provider_netzero,0.0
+cat__P_Email_Provider_msn,0.0
+cat__P_Email_Provider_me,0.0
+cat__P_Email_Provider_mail,0.0
+cat__P_Email_Provider_bellsouth,0.0
+cat__P_Email_Provider_live,0.0
+num__V89,0.0
+num__V88,0.0
+num__V84,0.0
+num__Identity_Available,0.0
+num__C_Missing_Count,0.0
+num__id_26,0.0
+num__V68,0.0
+num__V65,0.0
+num__id_24,0.0
+num__id_22,0.0
+num__id_21,0.0
+num__V216,0.0
+cat__P_emaildomain_mac.com,0.0
+cat__P_emaildomain_live.com.mx,0.0
+cat__P_emaildomain_juno.com,0.0
+cat__P_emaildomain_icloud.com,0.0
+cat__P_emaildomain_gmail,0.0
+cat__P_emaildomain_earthlink.net,0.0
+cat__P_emaildomain_cox.net,0.0
+num__V74,0.0
+num__V334,0.0
+num__V330,0.0
+num__V328,0.0
+num__V213,0.0
+num__V210,0.0
+cat__P_emaildomain_charter.net,0.0
+cat__P_emaildomain_aim.com,0.0
+cat__card6_infrequent_sklearn,0.0
+num__V57,0.0
+num__V50,0.0
+num__V46,0.0
+num__V198,0.0
+num__V196,0.0
+num__V195,0.0
+num__V193,0.0
+num__V100,0.0
+num__V95,0.0
+num__V93,0.0
+num__V249,0.0
+num__V233,0.0
+num__V230,0.0
+num__V222,0.0
+num__V192,0.0
+num__V191,0.0
+num__V190,0.0
+num__V186,0.0
+num__V185,0.0
+num__V184,0.0
+num__V183,0.0
+cat__R_emaildomain_mac.com,0.0
+cat__R_emaildomain_live.com,0.0
+cat__R_emaildomain_hotmail.fr,0.0
+cat__R_emaildomain_hotmail.es,0.0
+cat__R_emaildomain_gmx.de,0.0
+cat__R_emaildomain_comcast.net,0.0
+cat__R_emaildomain_bellsouth.net,0.0
+cat__R_emaildomain_att.net,0.0
+cat__R_emaildomain_aol.com,0.0
+cat__P_emaildomain_rocketmail.com,0.0
+cat__P_emaildomain_outlook.es,0.0
+num__V39,0.0
+num__V37,0.0
+num__V32,0.0
+num__V31,0.0
+num__V28,0.0
+num__V27,0.0
+cat__R_emaildomain_yahoo.com,0.0
+cat__R_emaildomain_web.de,0.0
+cat__R_emaildomain_verizon.net,0.0
+cat__R_emaildomain_sbcglobal.net,0.0
+cat__R_emaildomain_prodigy.net.mx,0.0
+cat__R_emaildomain_outlook.es,0.0
+cat__R_emaildomain_outlook.com,0.0
+cat__R_emaildomain_optonline.net,0.0
+cat__R_emaildomain_me.com,0.0
+cat__id_15_Unknown,0.0
+cat__id_15_Found,0.0
+cat__id_12_NotFound,0.0
+cat__id_12_Found,0.0
+cat__M9_T,0.0
+cat__M7_T,0.0
+cat__M2_T,0.0
+cat__M1_infrequent_sklearn,0.0
+cat__M1_T,0.0
+cat__R_emaildomain_infrequent_sklearn,0.0
+cat__R_emaildomain_ymail.com,0.0
+cat__R_emaildomain_yahoo.fr,0.0
+num__V41,0.0
+num__V40,0.0
+cat__id_30_Linux,0.0
+cat__id_30_Android 8.0.0,0.0
+cat__id_30_Android 7.1.1,0.0
+cat__id_30_Android,0.0
+cat__id_29_NotFound,0.0
+cat__id_29_Found,0.0
+num__V236,0.0
+num__V305,0.0
+num__V303,0.0
+num__V300,0.0
+num__V327,0.0
+num__V325,0.0
+num__V105,0.0
+num__V104,0.0
+cat__id_28_New,0.0
+cat__id_28_Found,0.0
+cat__id_27_infrequent_sklearn,0.0
+cat__id_27_Found,0.0
+cat__id_23_IP_PROXY:TRANSPARENT,0.0
+cat__id_23_IP_PROXY:HIDDEN,0.0
+cat__id_23_IP_PROXY:ANONYMOUS,0.0
+cat__id_16_NotFound,0.0
+num__V181,0.0
+num__V180,0.0
+num__V176,0.0
+num__V175,0.0
+num__V174,0.0
+num__V168,0.0
+num__V10,0.0
+cat__id_30_Mac OS X 10_11_6,0.0
+cat__id_30_Mac OS X 10_10_5,0.0
+cat__id_30_iOS 10.3.3,0.0
+cat__id_30_iOS 10.3.2,0.0
+cat__id_30_Mac OS X 10_9_5,0.0
+cat__id_30_Mac OS X 10_13_4,0.0
+num__V121,0.0
+num__V120,0.0
+num__V119,0.0
+num__V118,0.0
+num__V117,0.0
+num__V116,0.0
+cat__R_Email_Provider_charter,0.0
+num__V241,0.0
+num__V240,0.0
+num__V238,0.0
+num__V237,0.0
+num__V25,0.0
+num__V22,0.0
+num__V21,0.0
+num__V18,0.0
+num__V17,0.0
+num__V16,0.0
+num__V15,0.0
+num__V14,0.0
+cat__id_31_chrome 64.0 for android,0.0
+cat__id_31_chrome 62.0 for android,0.0
+cat__id_31_chrome 61.0,0.0
+cat__id_31_chrome 49.0,0.0
+cat__id_30_infrequent_sklearn,0.0
+cat__id_30_iOS 11.3.0,0.0
+cat__id_30_iOS 11.2.6,0.0
+cat__id_30_iOS 11.2.5,0.0
+cat__id_30_iOS 11.2.1,0.0
+cat__id_30_iOS 11.2.0,0.0
+cat__id_30_iOS 11.1.2,0.0
+cat__id_31_mobile safari 11.0,0.0
+cat__id_31_mobile safari 10.0,0.0
+cat__id_31_ie 11.0 for tablet,0.0
+cat__id_31_firefox 57.0,0.0
+num__V278,0.0
+num__V276,0.0
+num__V273,0.0
+num__V272,0.0
+num__V271,0.0
+num__V270,0.0
+num__V269,0.0
+num__V298,0.0
+num__V292,0.0
+num__V287,0.0
+num__V286,0.0
+cat__id_31_edge 16.0,0.0
+cat__id_31_edge 15.0,0.0
+cat__id_31_chrome generic for android,0.0
+cat__id_31_chrome generic,0.0
+cat__id_31_chrome 66.0 for android,0.0
+cat__id_31_chrome 66.0,0.0
+cat__id_31_chrome 65.0 for android,0.0
+cat__id_33_2001x1125,0.0
+cat__id_33_1680x1050,0.0
+cat__id_33_1600x900,0.0
+cat__id_33_1440x900,0.0
+cat__id_33_1366x767,0.0
+cat__id_33_1334x750,0.0
+cat__id_33_1280x800,0.0
+cat__id_33_1280x1024,0.0
+cat__id_33_1136x640,0.0
+cat__id_33_1024x768,0.0
+cat__id_31_safari 11.0,0.0
+cat__id_31_mobile safari generic,0.0
+cat__id_34_infrequent_sklearn,0.0
+cat__id_34_match_status:2,0.0
+cat__id_34_match_status:0,0.0
+cat__id_33_infrequent_sklearn,0.0
+cat__id_33_855x480,0.0
+cat__id_33_5120x2880,0.0
+cat__id_33_4096x2304,0.0
+cat__id_33_3840x2160,0.0
+cat__id_33_3360x2100,0.0
+cat__id_33_2880x1800,0.0
+cat__id_33_2736x1824,0.0
+cat__id_33_2732x2048,0.0
+cat__id_33_2560x1600,0.0
+cat__id_33_2436x1125,0.0
+cat__id_33_2220x1080,0.0
+cat__DeviceInfo_SM-G930V Build/NRD90M,0.0
+cat__DeviceInfo_SM-G610M Build/MMB29K,0.0
+cat__DeviceInfo_SM-G570M Build/MMB29K,0.0
+cat__DeviceInfo_SM-G531H Build/LMY48B,0.0
+cat__DeviceInfo_SM-A300H Build/LRX22G,0.0
+cat__DeviceInfo_SAMSUNG,0.0
+cat__DeviceInfo_Moto G (4) Build/NPJ25.93-14.7,0.0
+cat__DeviceInfo_LG-M700 Build/NMF26X,0.0
+cat__DeviceInfo_ALE-L23 Build/HuaweiALE-L23,0.0
+cat__id_38_T,0.0
+cat__id_38_F,0.0
+cat__id_37_T,0.0
+cat__id_36_T,0.0
+cat__id_36_F,0.0
+cat__id_35_T,0.0
+cat__DeviceInfo_SM-J700M Build/MMB29K,0.0
+num__V163,0.0
+num__V158,0.0
+num__V157,0.0
+num__V155,0.0
+num__V154,0.0
+cat__R_Email_Provider_yahoo,0.0
+cat__R_Email_Provider_web,0.0
+cat__R_Email_Provider_verizon,0.0
+num__V114,0.0
+num__V113,0.0
+num__V112,0.0
+num__V108,0.0
+num__V107,0.0
+cat__DeviceInfo_SM-J320M Build/LMY47V,0.0
+cat__DeviceInfo_SM-G955U Build/NRD90M,0.0
+cat__DeviceInfo_SM-G950U Build/NRD90M,0.0
+cat__DeviceInfo_SM-G950F Build/NRD90M,0.0
+num__V137,0.0
+cat__P_Email_Provider_verizon,0.0
+num__V125,0.0
+num__V123,0.0
+num__V122,0.0
+cat__R_Email_Provider_optonline,0.0
+cat__P_Email_Provider_outlook,0.0
+cat__P_Email_Provider_optonline,0.0
+cat__R_Email_Provider_me,0.0
+cat__R_Email_Provider_mac,0.0
+cat__R_Email_Provider_live,0.0
+cat__R_Email_Provider_icloud,0.0
+cat__R_Email_Provider_cox,0.0
+num__V263,0.0
+cat__DeviceInfo_Windows,0.0
+cat__DeviceInfo_SM-N950U Build/NMF26X,0.0
+cat__R_Email_Provider_aol,0.0
+cat__P_Email_Provider_att,0.0
+num__V1,0.0
+cat__R_Email_Provider_comcast,0.0
+cat__P_Email_Provider_aol,0.0
+cat__P_Email_Provider_aim,0.0
+cat__TransactionAmt_Category_Very_Low,0.0
+cat__TransactionAmt_Category_Very_High,0.0
+cat__TransactionAmt_Category_Extreme,0.0
+cat__P_Email_Provider_juno,0.0
+cat__P_Email_Provider_icloud,0.0
+cat__P_Email_Provider_frontier,0.0
+cat__P_Email_Provider_earthlink,0.0
+cat__P_Email_Provider_cox,0.0
+cat__P_Email_Provider_comcast,0.0
+cat__P_Email_Provider_charter,0.0
+cat__R_Email_Provider_bellsouth,0.0

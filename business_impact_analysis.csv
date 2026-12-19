@@ -1,0 +1,7 @@
+Business Indicator,Value
+Total Transactions,118108
+Fraud Transactions Detected,3329
+Fraud Transactions Missed,804
+Legitimate Transactions Correctly Approved,102134
+Legitimate Transactions Flagged,11841
+Total Fraud Alerts,15170
